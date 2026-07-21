@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Alerts &amp; Notifications | FloodGuard Mumbai</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#90003d",
+                    "secondary": "#5f5e5e",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "primary-fixed-dim": "#ffb1c0",
+                    "background": "#fff8f7",
+                    "primary-container": "#e40a65",
+                    "on-secondary-container": "#636262",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#3f0017",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed-variant": "#474746",
+                    "on-background": "#28171a",
+                    "inverse-primary": "#ffb1c0",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "on-tertiary-container": "#f7fff2",
+                    "surface-variant": "#fadbdf",
+                    "outline-variant": "#e4bdc3",
+                    "surface-container-highest": "#fadbdf",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#00531a",
+                    "inverse-surface": "#3e2b2f",
+                    "inverse-on-surface": "#ffecee",
+                    "surface-dim": "#f1d3d7",
+                    "surface-container-high": "#ffe1e5",
+                    "primary-fixed": "#ffd9df",
+                    "surface-container": "#ffe9eb",
+                    "tertiary-fixed-dim": "#60df72",
+                    "secondary-container": "#e2dfde",
+                    "surface": "#fff8f7",
+                    "on-primary-container": "#fffbff",
+                    "on-error": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "primary": "#b7004f",
+                    "outline": "#8f6f74",
+                    "error": "#ba1a1a",
+                    "secondary-fixed": "#e5e2e1",
+                    "on-surface-variant": "#5b3f44",
+                    "surface-tint": "#bc0051",
+                    "on-tertiary-fixed": "#002106",
+                    "tertiary-fixed": "#7efd8b",
+                    "on-surface": "#28171a",
+                    "surface-container-low": "#fff0f1",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#fff8f7",
+                    "tertiary-container": "#008730",
+                    "tertiary": "#006b24"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "unit": "4px",
+                    "md": "16px",
+                    "margin-desktop": "48px",
+                    "sm": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "xs": "4px",
+                    "xl": "40px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Atkinson Hyperlegible Next"],
+                    "body-md": ["Atkinson Hyperlegible Next"],
+                    "headline-lg-mobile": ["Atkinson Hyperlegible Next"],
+                    "display-lg": ["Atkinson Hyperlegible Next"],
+                    "label-sm": ["JetBrains Mono"],
+                    "headline-lg": ["Atkinson Hyperlegible Next"],
+                    "body-lg": ["Atkinson Hyperlegible Next"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #F8F9FA;
+            font-family: 'Atkinson Hyperlegible Next', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #e4bdc3;
+            border-radius: 10px;
+        }
+        .status-pill {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="text-on-background">
+<!-- Top Bar Navigation Shell (Contextual) -->
+<header class="fixed top-0 w-full flex justify-between items-center px-lg h-16 bg-primary dark:bg-primary-container shadow-md z-50">
+<div class="flex items-center gap-md">
+<span class="text-headline-md font-headline-md font-extrabold text-on-primary">FloodGuard Mumbai</span>
+</div>
+<div class="flex items-center gap-md">
+<div class="hidden md:flex items-center bg-on-primary/10 rounded-lg px-md py-xs">
+<span class="material-symbols-outlined text-on-primary mr-sm" data-icon="search">search</span>
+<input class="bg-transparent border-none text-on-primary placeholder:text-on-primary/60 focus:ring-0 text-body-md w-64" placeholder="Search notifications..." type="text"/>
+</div>
+<button class="p-sm hover:bg-primary-container/20 transition-colors rounded-full relative">
+<span class="material-symbols-outlined text-on-primary" data-icon="notifications_active">notifications_active</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-white rounded-full"></span>
+</button>
+<button class="p-sm hover:bg-primary-container/20 transition-colors rounded-full">
+<span class="material-symbols-outlined text-on-primary" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Side Navigation Bar -->
+<aside class="hidden md:flex flex-col h-screen fixed left-0 top-0 pt-16 w-64 bg-surface-container-low border-r border-outline-variant z-40">
+<div class="px-md py-lg border-b border-outline-variant/30">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="admin_panel_settings">admin_panel_settings</span>
+</div>
+<div>
+<p class="text-headline-sm font-headline-sm font-bold text-primary">Control Center</p>
+<p class="text-label-sm font-label-sm text-secondary">Mumbai Metropolitan</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 px-sm py-md space-y-unit overflow-y-auto custom-scrollbar">
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all" href="index.html">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-label-sm font-label-sm">Live Dashboard</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+<span class="text-label-sm font-label-sm">Flood Maps</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-primary bg-primary/5 border-r-4 border-primary font-bold translate-x-1 duration-150" href="alerts.html">
+<span class="material-symbols-outlined" data-icon="warning">warning</span>
+<span class="text-label-sm font-label-sm">Alerts History</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="sensors">sensors</span>
+<span class="text-label-sm font-label-sm">Sensor Network</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="emergency_share">emergency_share</span>
+<span class="text-label-sm font-label-sm">Emergency Plan</span>
+</a>
+</nav>
+<div class="p-md mt-auto">
+<button class="w-full bg-primary text-on-primary py-md px-lg rounded-lg font-bold flex items-center justify-center gap-sm shadow-md hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined" data-icon="add_alert">add_alert</span>
+                Report Flood
+            </button>
+</div>
+<div class="px-sm py-md border-t border-outline-variant/30 space-y-unit">
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-label-sm font-label-sm">Settings</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="text-label-sm font-label-sm">Support</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="md:ml-64 pt-24 pb-12 px-margin-mobile md:px-margin-desktop min-h-screen">
+<!-- Page Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-md mb-xl">
+<div>
+<h1 class="text-display-lg font-display-lg text-on-background">Alerts &amp; Notifications</h1>
+<p class="text-body-lg font-body-lg text-secondary max-w-2xl mt-sm">Monitor critical system warnings, weather advisories, and emergency protocols across the Mumbai Metropolitan Region.</p>
+</div>
+<button class="flex items-center gap-sm px-lg py-md rounded-lg border-2 border-outline text-secondary font-bold hover:bg-surface-container-low transition-colors h-fit">
+<span class="material-symbols-outlined" data-icon="done_all">done_all</span>
+                Mark all as read
+            </button>
+</div>
+<!-- Filtering Section -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md mb-lg flex flex-col md:flex-row items-center justify-between gap-md">
+<div class="flex flex-wrap items-center gap-sm">
+<button class="status-pill px-lg py-sm rounded-full bg-primary text-on-primary text-label-sm font-bold shadow-sm">All</button>
+<button class="status-pill px-lg py-sm rounded-full bg-surface-container text-secondary text-label-sm font-bold hover:bg-surface-container-high">Emergency</button>
+<button class="status-pill px-lg py-sm rounded-full bg-surface-container text-secondary text-label-sm font-bold hover:bg-surface-container-high">Weather</button>
+<button class="status-pill px-lg py-sm rounded-full bg-surface-container text-secondary text-label-sm font-bold hover:bg-surface-container-high">System</button>
+</div>
+<div class="w-full md:w-auto relative">
+<span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-outline" data-icon="filter_list">filter_list</span>
+<select class="pl-xl pr-lg py-sm bg-surface-container-low border border-outline-variant rounded-lg text-label-sm font-bold text-on-surface focus:ring-primary focus:border-primary appearance-none cursor-pointer">
+<option>Sort by: Newest First</option>
+<option>Sort by: Severity</option>
+<option>Sort by: Location</option>
+</select>
+</div>
+</div>
+<!-- Alerts List -->
+<div class="space-y-md">
+<!-- Critical Alert -->
+<div class="bg-white rounded-xl border-l-8 border-primary p-lg shadow-sm flex gap-lg hover:shadow-md transition-shadow group">
+<div class="w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[32px]" data-icon="report_gmailerrorred">report_gmailerrorred</span>
+</div>
+<div class="flex-1">
+<div class="flex items-start justify-between mb-xs">
+<h3 class="text-headline-md font-headline-md text-on-background">Severe Flood Warning - Dharavi Sector 3</h3>
+<span class="bg-primary text-white text-[10px] uppercase tracking-widest font-extrabold px-md py-xs rounded-full">Critical</span>
+</div>
+<p class="text-body-md text-secondary mb-md">Water levels at Sensor DH-03 have exceeded 1.2m. Residents are advised to move to higher ground immediately. Rapid response teams dispatched.</p>
+<div class="flex items-center gap-lg">
+<div class="flex items-center gap-xs text-label-sm text-outline">
+<span class="material-symbols-outlined text-[18px]" data-icon="schedule">schedule</span>
+                            2 mins ago
+                        </div>
+<div class="flex items-center gap-xs text-label-sm text-outline">
+<span class="material-symbols-outlined text-[18px]" data-icon="location_on">location_on</span>
+                            Dharavi, G/North Ward
+                        </div>
+</div>
+</div>
+<div class="flex flex-col gap-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-sm rounded-lg hover:bg-surface-container text-secondary"><span class="material-symbols-outlined" data-icon="more_vert">more_vert</span></button>
+<button class="p-sm rounded-lg hover:bg-surface-container text-primary"><span class="material-symbols-outlined" data-icon="map">map</span></button>
+</div>
+</div>
+<!-- Warning Alert -->
+<div class="bg-white rounded-xl border-l-8 border-[#F59E0B] p-lg shadow-sm flex gap-lg hover:shadow-md transition-shadow group">
+<div class="w-14 h-14 rounded-lg bg-amber-50 flex items-center justify-center text-[#B45309] shrink-0">
+<span class="material-symbols-outlined text-[32px]" data-icon="tsunami">tsunami</span>
+</div>
+<div class="flex-1">
+<div class="flex items-start justify-between mb-xs">
+<h3 class="text-headline-md font-headline-md text-on-background">High Tide Advisory - 4.85m at 14:42 PM</h3>
+<span class="bg-amber-100 text-amber-800 text-[10px] uppercase tracking-widest font-extrabold px-md py-xs rounded-full">Warning</span>
+</div>
+<p class="text-body-md text-secondary mb-md">Coincidental rainfall may cause localized flooding in low-lying areas. Sea walls monitored at Worli and Marine Drive.</p>
+<div class="flex items-center gap-lg">
+<div class="flex items-center gap-xs text-label-sm text-outline">
+<span class="material-symbols-outlined text-[18px]" data-icon="schedule">schedule</span>
+                            15 mins ago
+                        </div>
+<div class="flex items-center gap-xs text-label-sm text-outline">
+<span class="material-symbols-outlined text-[18px]" data-icon="waves">waves</span>
+                            Arabian Sea Coast
+                        </div>
+</div>
+</div>
+<div class="flex flex-col gap-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-sm rounded-lg hover:bg-surface-container text-secondary"><span class="material-symbols-outlined" data-icon="more_vert">more_vert</span></button>
+<button class="p-sm rounded-lg hover:bg-surface-container text-primary"><span class="material-symbols-outlined" data-icon="visibility">visibility</span></button>
+</div>
+</div>
+<!-- Info Alert -->
+<div class="bg-white rounded-xl border-l-8 border-tertiary-container p-lg shadow-sm flex gap-lg hover:shadow-md transition-shadow group">
+<div class="w-14 h-14 rounded-lg bg-tertiary/10 flex items-center justify-center text-tertiary shrink-0">
+<span class="material-symbols-outlined text-[32px]" data-icon="info">info</span>
+</div>
+<div class="flex-1">
+<div class="flex items-start justify-between mb-xs">
+<h3 class="text-headline-md font-headline-md text-on-background">System Update: New sensor deployed in Ward K/West</h3>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] uppercase tracking-widest font-extrabold px-md py-xs rounded-full">Info</span>
+</div>
+<p class="text-body-md text-secondary mb-md">Expansion of the IoT mesh network continues. Sensor ID K-W-104 is now live and transmitting real-time precipitation data.</p>
+<div class="flex items-center gap-lg">
+<div class="flex items-center gap-xs text-label-sm text-outline">
+<span class="material-symbols-outlined text-[18px]" data-icon="schedule">schedule</span>
+                            1 hour ago
+                        </div>
+<div class="flex items-center gap-xs text-label-sm text-outline">
+<span class="material-symbols-outlined text-[18px]" data-icon="router">router</span>
+                            System Network
+                        </div>
+</div>
+</div>
+<div class="flex flex-col gap-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-sm rounded-lg hover:bg-surface-container text-secondary"><span class="material-symbols-outlined" data-icon="more_vert">more_vert</span></button>
+</div>
+</div>
+<!-- Warning Alert 2 -->
+<div class="bg-white rounded-xl border-l-8 border-[#F59E0B] p-lg shadow-sm flex gap-lg hover:shadow-md transition-shadow group">
+<div class="w-14 h-14 rounded-lg bg-amber-50 flex items-center justify-center text-[#B45309] shrink-0">
+<span class="material-symbols-outlined text-[32px]" data-icon="cloud_rain">cloud_domains</span>
+</div>
+<div class="flex-1">
+<div class="flex items-start justify-between mb-xs">
+<h3 class="text-headline-md font-headline-md text-on-background">Heavy Rain Alert - Northern Suburbs</h3>
+<span class="bg-amber-100 text-amber-800 text-[10px] uppercase tracking-widest font-extrabold px-md py-xs rounded-full">Warning</span>
+</div>
+<p class="text-body-md text-secondary mb-md">IMD predicts heavy rainfall (65mm-115mm) over the next 3 hours for Borivali and Kandivali areas. Potential waterlogging on WEH.</p>
+<div class="flex items-center gap-lg">
+<div class="flex items-center gap-xs text-label-sm text-outline">
+<span class="material-symbols-outlined text-[18px]" data-icon="schedule">schedule</span>
+                            3 hours ago
+                        </div>
+</div>
+</div>
+<div class="flex flex-col gap-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-sm rounded-lg hover:bg-surface-container text-secondary"><span class="material-symbols-outlined" data-icon="more_vert">more_vert</span></button>
+</div>
+</div>
+</div>
+<!-- Load More / Empty State Guidance -->
+<div class="mt-xl text-center">
+<button class="text-primary font-bold text-label-sm hover:underline py-md">View 24 older notifications</button>
+</div>
+</main>
+<!-- Map Context Widget (Visual Element) -->
+<div class="hidden lg:block fixed bottom-lg right-lg w-80 bg-white rounded-xl border border-outline-variant shadow-lg overflow-hidden z-30">
+<div class="relative h-40">
+<div class="absolute inset-0 bg-surface-container" data-alt="A detailed digital map of Mumbai showing heat zones for flood risk. The map uses a sophisticated color palette of deep pinks and neutral grays to indicate severity. The visual style is high-contrast, professional, and data-dense, fitting for an emergency management dashboard." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAqbW35cr5KcUQbCqCqPLdwVJQRj2AX65NQD3PTZhKajoKTUWEloNXQDHpHbP_h8FIdCtErgNtwHSI8-MKqSDw-owQiJjSfBRQ9w4dkNLhFlBaf9hCyKAp4oLRy5NKSQsMJst3KAGuY7hx_F9exOE1mYe9gC_eXFl5Rrfy-4oZUzMw70d6WgM7nVcOUA2wtCKuWqMtynByM4X12NRUMJRT4tN5hs-eDe1NU08hEDr5M-cS97nEdDOSA9tJ9zHf3y5EL9AHQE_ucPoeS')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-md left-md">
+<p class="text-on-primary font-bold text-body-md">Live Risk Map</p>
+<p class="text-on-primary/80 text-label-sm">Active Alerts: 4 Zones</p>
+</div>
+</div>
+<div class="p-md flex items-center justify-between">
+<span class="text-label-sm font-label-sm text-secondary">Updated: Just Now</span>
+<button class="text-primary text-label-sm font-bold flex items-center gap-xs">
+                Expand Map <span class="material-symbols-outlined text-sm" data-icon="open_in_full">open_in_full</span>
+</button>
+</div>
+</div>
+<!-- Bottom Nav for Mobile -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-surface-container-low border-t border-outline-variant flex items-center justify-around py-sm z-50">
+<button class="flex flex-col items-center gap-xs p-sm text-secondary">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-[10px] font-bold">Dashboard</span>
+</button>
+<button class="flex flex-col items-center gap-xs p-sm text-primary">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="text-[10px] font-bold">Alerts</span>
+</button>
+<button class="flex flex-col items-center gap-xs p-sm text-secondary">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+<span class="text-[10px] font-bold">Maps</span>
+</button>
+<button class="flex flex-col items-center gap-xs p-sm text-secondary">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-[10px] font-bold">Settings</span>
+</button>
+</nav>
+<script>
+        // Micro-interaction for filter toggling
+        const filterButtons = document.querySelectorAll('.status-pill');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-primary', 'text-on-primary');
+                    b.classList.add('bg-surface-container', 'text-secondary');
+                });
+                btn.classList.remove('bg-surface-container', 'text-secondary');
+                btn.classList.add('bg-primary', 'text-on-primary');
+            });
+        });
+
+        // Simulating alert arrival with a subtle glow effect
+        setTimeout(() => {
+            const criticalAlert = document.querySelector('.border-primary');
+            if (criticalAlert) {
+                criticalAlert.classList.add('ring-2', 'ring-primary/20', 'ring-offset-2');
+                setTimeout(() => criticalAlert.classList.remove('ring-2', 'ring-primary/20', 'ring-offset-2'), 2000);
+            }
+        }, 3000);
+    </script>
+</body></html>

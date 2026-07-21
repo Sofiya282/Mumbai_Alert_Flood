@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#fff8f7",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#006b24",
+                    "surface-bright": "#fff8f7",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#3f0017",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#ffe9eb",
+                    "tertiary-fixed-dim": "#60df72",
+                    "secondary-fixed": "#e5e2e1",
+                    "primary": "#b7004f",
+                    "surface-dim": "#f1d3d7",
+                    "on-tertiary-fixed-variant": "#00531a",
+                    "surface-container-highest": "#fadbdf",
+                    "on-error": "#ffffff",
+                    "outline": "#8f6f74",
+                    "on-tertiary-fixed": "#002106",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "outline-variant": "#e4bdc3",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-primary": "#ffb1c0",
+                    "surface-tint": "#bc0051",
+                    "inverse-on-surface": "#ffecee",
+                    "secondary-container": "#e2dfde",
+                    "inverse-surface": "#3e2b2f",
+                    "error": "#ba1a1a",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#008730",
+                    "tertiary-fixed": "#7efd8b",
+                    "on-background": "#28171a",
+                    "primary-container": "#e40a65",
+                    "on-surface": "#28171a",
+                    "surface-variant": "#fadbdf",
+                    "secondary": "#5f5e5e",
+                    "surface-container-high": "#ffe1e5",
+                    "on-tertiary-container": "#f7fff2",
+                    "on-primary-fixed-variant": "#90003d",
+                    "background": "#fff8f7",
+                    "on-primary-container": "#fffbff",
+                    "on-surface-variant": "#5b3f44",
+                    "on-secondary-container": "#636262",
+                    "primary-fixed": "#ffd9df",
+                    "on-secondary-fixed-variant": "#474746",
+                    "surface-container-low": "#fff0f1",
+                    "primary-fixed-dim": "#ffb1c0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "margin-mobile": "16px",
+                    "sm": "8px",
+                    "gutter": "24px",
+                    "margin-desktop": "48px",
+                    "md": "16px",
+                    "xs": "4px",
+                    "xl": "40px",
+                    "unit": "4px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Atkinson Hyperlegible Next"],
+                    "display-lg": ["Atkinson Hyperlegible Next"],
+                    "headline-lg-mobile": ["Atkinson Hyperlegible Next"],
+                    "body-md": ["Atkinson Hyperlegible Next"],
+                    "body-lg": ["Atkinson Hyperlegible Next"],
+                    "headline-lg": ["Atkinson Hyperlegible Next"],
+                    "label-sm": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    }catch(_e){}</script><meta charset="utf-8"/></head><body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline flex justify-between items-center w-full px-4 md:px-margin-desktop py-md max-w-full sticky top-0 z-[60]">
+<div class="flex items-center gap-md">
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">Mumbai Alert</span>
+</div>
+<nav class="hidden md:flex items-center gap-lg">
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary pb-1 font-headline-md text-headline-md transition-colors" href="index.html">Dashboard</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary-container dark:hover:text-primary-fixed-dim transition-colors font-headline-md text-headline-md" href="report.html">Reports</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary-container dark:hover:text-primary-fixed-dim transition-colors font-headline-md text-headline-md" href="resources.html">Resources</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary-container dark:hover:text-primary-fixed-dim transition-colors font-headline-md text-headline-md" href="alerts.html">Alerts</a>
+</nav>
+<div class="flex items-center gap-md">
+<button class="hidden lg:flex items-center gap-xs px-md py-sm bg-primary text-on-primary rounded-lg font-bold hover:scale-95 active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined">call</span>
+                Emergency Call
+            </button>
+<div class="flex gap-sm">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer p-sm hover:bg-surface-variant rounded-full transition-colors">notifications</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer p-sm hover:bg-surface-variant rounded-full transition-colors">account_circle</span>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative w-full overflow-hidden min-h-[716px] flex flex-col justify-center items-center px-4 md:px-margin-desktop py-xl">
+<!-- Atmospheric Shader Background -->
+<div class="relative z-10 text-center max-w-4xl mx-auto space-y-lg">
+<!-- Status Banner -->
+<div class="inline-flex items-center gap-sm bg-surface-container-highest px-md py-sm rounded-full border border-primary/20 shadow-sm">
+<span class="w-3 h-3 bg-primary rounded-full status-pulse"></span>
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase">System Status: Vigilant</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface md:leading-tight">
+                    Mumbai Resilience Protocol: <br/>
+<span class="text-primary">Minor Waterlogging Detected</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Precise monitoring and coordinated response for Mumbai's monsoon challenges. Stay informed with real-time water levels and tidal schedules.
+                </p>
+<!-- High Tide Feed (BMC Official) -->
+<div class="glass-panel border border-outline-variant p-md rounded-xl max-w-md mx-auto flex items-start gap-md text-left shadow-lg">
+<div class="p-sm bg-primary-container rounded-lg">
+<span class="material-symbols-outlined text-on-primary-container">waves</span>
+</div>
+<div>
+<div class="flex justify-between items-center mb-xs">
+<span class="font-bold text-on-surface text-sm uppercase tracking-tighter">BMC High Tide Warning</span>
+<span class="text-xs font-label-sm bg-surface-variant px-xs rounded text-primary">LIVE</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                            Next High Tide: <strong>4.85m @ 14:42 PM</strong>. Low-lying areas in Colaba and Dadar advised to exercise caution.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Cards Grid -->
+<section class="px-4 md:px-margin-desktop py-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Citizen Card -->
+<div class="group relative bg-surface border-2 border-transparent hover:border-primary rounded-xl overflow-hidden shadow-md transition-all duration-300 flex flex-col h-full cursor-pointer">
+<div class="h-64 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A cinematic, high-contrast photograph of a Mumbai street during a light monsoon rain, with modern architectural elements reflecting in shallow water. The lighting is moody with soft pink and grey tones, creating an urban resilience atmosphere. The shot uses a professional shallow depth of field, highlighting the clean, modern aesthetics of the city." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHmvy4e-RpO7XptTyrEwZssiM7ZzJufw3KM_trrN-rbmd4uy7hZLm7hVwpsETFD9jUUD7RO1_x5E6arP-vqo8zZYITTum4PUyJge86Qhz4TnUHEQ1A2ee4wejwtjjWyEWZ7LkIFKV4Y5tsBBFRCGX4VQcANHimxhNk-QnCHguRwJfxDPYUTMwxWxNRignxURH2z2jm5Cmu03Rugw8BXlXd1nBQoDi_psAx4UKZqh6wYcmqQvWEDAwh1p8Gy_qpwCHnCV1hwdWpDwrs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-md left-md">
+<span class="material-symbols-outlined text-on-primary text-4xl mb-sm" style='font-variation-settings: "FILL" 1;'>person</span>
+<a href="citizen.html">I am a Citizen</a>
+</div>
+</div>
+<div class="p-lg flex-grow flex flex-col justify-between">
+<p class="text-on-surface-variant mb-md font-body-md">
+                            Access live flood maps, report local waterlogging incidents, and find the nearest relief centers or safe routes during heavy rainfall.
+                        </p>
+<div class="flex items-center text-primary font-bold gap-xs group-hover:translate-x-2 transition-transform">
+                            Enter Public Portal <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- NGO/Worker Card -->
+<div class="group relative bg-surface border-2 border-transparent hover:border-tertiary rounded-xl overflow-hidden shadow-md transition-all duration-300 flex flex-col h-full cursor-pointer">
+<div class="h-64 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A professional documentary-style photo of an emergency response command center with glowing screens displaying maps and data charts. The room is clean, high-tech, and minimal, bathed in a cool light with green and white accents. The focus is on the technological precision used for urban crisis management." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMRZzPfU1cgftOexcEaecb7bv2eeRO_1jM46JJ7eSe47oAqJh9JOn_uLr-qNhcCvV1txMiww6C6a65uuyjHzJvvm5o47Dub8_L7XezZvkKkXtoVOfmMP-59rsmlTVTvQL2xn95IXnJ3RMf5TJJxkzMdvTqkoHKDkMk4ftKeDuvBg3o9Pf5puAMhAs5g4ZGTtCu2uZs4i5_uDI95tsA_N-zvKlGyMmyhi1dqYDsBTxNvWunEnuYGmzYrs_5a2b80QuI5cehGY30AJnc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-tertiary/80 to-transparent"></div>
+<div class="absolute bottom-md left-md">
+<span class="material-symbols-outlined text-on-tertiary text-4xl mb-sm" style='font-variation-settings: "FILL" 1;'>medical_services</span>
+
+<a href="ngo.html"><h2 class="font-headline-lg text-headline-lg text-on-tertiary">I am an NGO/Worker</h2></a>
+</div>
+</div>
+<div class="p-lg flex-grow flex flex-col justify-between">
+<p class="text-on-surface-variant mb-md font-body-md">
+                            Coordinate resource deployment, access high-density sensor data, and manage field reports from the unified Command Center dashboard.
+                        </p>
+<div class="flex items-center text-tertiary font-bold gap-xs group-hover:translate-x-2 transition-transform">
+                            Access Command Center <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Data Insights -->
+<section class="px-4 md:px-margin-desktop py-xl">
+<div class="max-w-7xl mx-auto space-y-lg">
+<div class="flex items-end justify-between">
+<div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Real-time Urban Pulse</h3>
+<p class="text-on-surface-variant">Live data from 124 BMC sensor points across Mumbai.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-xs">
+                        Full Analytics <span class="material-symbols-outlined">analytics</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-md md:h-[400px]">
+<!-- Large Map View -->
+<div class="md:col-span-2 bg-surface-container rounded-xl overflow-hidden border border-outline-variant relative group cursor-pointer">
+<div class="absolute inset-0" data-alt="A high-detail digital map visualization of Mumbai, specifically showing the coastal areas and major road networks. Overlaid on the map are semi-transparent pink heat-zones indicating current water levels and sensor locations. The map has a modern, minimalist dark-mode aesthetic with clean vector lines." data-location="Mumbai" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDmuDftnADiT7w7rt_2WD3d3mgO1P78UruCPwvnkqBoYffmyJbVCIgETIVCbILOp6pq9MThfvGecvDlXLrF1OLjDBmorm8GOM4s7FWGBsyZzrfUBsPpadgoUdOUrrNvA0khZ67f4IW40K1Dy2tnr7wZM-jahB3ByJs_2ucqx2ypP6VZJrmUEwbwDuP8ClU7eLGcdFH4Hz1GuzU-cg4EHBAgypfvq7eWUlCW-AgXHFQcr8IOVdcXduoet2r_9fEZt_vtagnBJtBzVAVH");'></div>
+<div class="absolute top-md left-md glass-panel p-sm rounded-lg border border-outline-variant shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface">MAP VIEW: LIVE RAINFALL</span>
+</div>
+<div class="absolute bottom-0 left-0 right-0 p-md bg-gradient-to-t from-background to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+<p class="text-sm font-bold text-primary">Expand interactive flood map</p>
+</div>
+</div>
+<!-- Tide Data -->
+<div class="bg-surface border border-outline-variant rounded-xl p-md flex flex-col justify-between">
+<div class="space-y-sm">
+<span class="material-symbols-outlined text-primary">tsunami</span>
+<h4 class="font-headline-md text-headline-md">Tide Levels</h4>
+</div>
+<div class="space-y-md">
+<div class="flex justify-between items-center border-b border-outline-variant pb-sm">
+<span class="text-sm text-on-surface-variant">Current</span>
+<span class="font-bold text-on-surface">2.4m</span>
+</div>
+<div class="flex justify-between items-center border-b border-outline-variant pb-sm">
+<span class="text-sm text-on-surface-variant">Peak (2h)</span>
+<span class="font-bold text-error">4.9m</span>
+</div>
+</div>
+<div class="text-xs text-on-surface-variant font-label-sm italic">Updated: 1 min ago</div>
+</div>
+<!-- Sensor Activity -->
+<div class="bg-surface border border-outline-variant rounded-xl p-md flex flex-col justify-between">
+<div class="space-y-sm">
+<span class="material-symbols-outlined text-primary">sensors</span>
+<h4 class="font-headline-md text-headline-md">Sensor Grid</h4>
+</div>
+<div class="flex flex-col items-center justify-center space-y-sm">
+<span class="text-4xl font-bold text-on-surface">98%</span>
+<span class="text-xs uppercase tracking-widest text-on-surface-variant">Operational</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[98%]"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 md:hidden bg-surface dark:bg-inverse-surface border-t border-outline-variant dark:border-outline shadow-md">
+<div class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-2xl p-2">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-secondary-fixed-variant p-2">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-sm text-label-sm">Report</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-secondary-fixed-variant p-2">
+<span class="material-symbols-outlined">map</span>
+<span class="font-label-sm text-label-sm">Map</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-secondary-fixed-variant p-2">
+<span class="material-symbols-outlined">warning</span>
+<span class="font-label-sm text-label-sm">Alerts</span>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="bg-inverse-surface text-inverse-on-surface px-4 md:px-margin-desktop py-xl mt-xl">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-lg">
+<div class="space-y-md max-w-md">
+<span class="font-headline-md text-headline-md font-bold text-primary-fixed">FloodGuard Mumbai</span>
+<p class="text-sm opacity-80 leading-relaxed">
+                    An open-source initiative supported by the BMC and Disaster Management Mumbai. Designed for precision, accessibility, and urgent response during extreme weather events.
+                </p>
+<div class="flex gap-md">
+<span class="material-symbols-outlined cursor-pointer hover:text-primary-fixed transition-colors">facebook</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary-fixed transition-colors">public</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary-fixed transition-colors">rss_feed</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-xl">
+<div>
+<h5 class="font-bold mb-md text-primary-fixed">Resources</h5>
+<ul class="space-y-sm text-sm opacity-80">
+<li class=""><a class="hover:underline" href="#">BMC Tidal Chart</a></li>
+<li class=""><a class="hover:underline" href="#">Safe Zones Directory</a></li>
+<li class=""><a class="hover:underline" href="#">Monsoon Guidelines</a></li>
+<li class=""><a class="hover:underline" href="#">Contact Authorities</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold mb-md text-primary-fixed">Platform</h5>
+<ul class="space-y-sm text-sm opacity-80">
+<li class=""><a class="hover:underline" href="#">API Access</a></li>
+<li class=""><a class="hover:underline" href="#">Privacy Policy</a></li>
+<li class=""><a class="hover:underline" href="#">Support Hub</a></li>
+<li class=""><a class="hover:underline" href="#">System Status</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto border-t border-outline/30 mt-xl pt-lg text-center text-xs opacity-60">
+            © 2024 FloodGuard Mumbai. Designed for urban resilience.
+        </div>
+</footer>
+<script>
+        // Micro-interactions for status hover
+        document.querySelectorAll('.group').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                // Subtle interaction logic can go here
+            });
+        });
+
+        // Simple ticker animation simulation for the High Tide warning
+        const tideInfo = document.querySelector('.tide-info');
+        if (tideInfo) {
+            // Potential dynamic update logic
+        }
+    </script>
+</body></html>

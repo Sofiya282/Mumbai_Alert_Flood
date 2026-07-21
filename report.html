@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface": "#fff8f7",
+                "secondary-fixed-dim": "#c8c6c5",
+                "on-tertiary": "#ffffff",
+                "tertiary": "#006b24",
+                "surface-bright": "#fff8f7",
+                "on-primary": "#ffffff",
+                "on-secondary": "#ffffff",
+                "on-primary-fixed": "#3f0017",
+                "error-container": "#ffdad6",
+                "surface-container": "#ffe9eb",
+                "tertiary-fixed-dim": "#60df72",
+                "secondary-fixed": "#e5e2e1",
+                "primary": "#b7004f",
+                "surface-dim": "#f1d3d7",
+                "on-tertiary-fixed-variant": "#00531a",
+                "surface-container-highest": "#fadbdf",
+                "on-error": "#ffffff",
+                "outline": "#8f6f74",
+                "on-tertiary-fixed": "#002106",
+                "on-secondary-fixed": "#1c1b1b",
+                "outline-variant": "#e4bdc3",
+                "surface-container-lowest": "#ffffff",
+                "inverse-primary": "#ffb1c0",
+                "surface-tint": "#bc0051",
+                "inverse-on-surface": "#ffecee",
+                "secondary-container": "#e2dfde",
+                "inverse-surface": "#3e2b2f",
+                "error": "#ba1a1a",
+                "on-error-container": "#93000a",
+                "tertiary-container": "#008730",
+                "tertiary-fixed": "#7efd8b",
+                "on-background": "#28171a",
+                "primary-container": "#e40a65",
+                "on-surface": "#28171a",
+                "surface-variant": "#fadbdf",
+                "secondary": "#5f5e5e",
+                "surface-container-high": "#ffe1e5",
+                "on-tertiary-container": "#f7fff2",
+                "on-primary-fixed-variant": "#90003d",
+                "background": "#fff8f7",
+                "on-primary-container": "#fffbff",
+                "on-surface-variant": "#5b3f44",
+                "on-secondary-container": "#636262",
+                "primary-fixed": "#ffd9df",
+                "on-secondary-fixed-variant": "#474746",
+                "surface-container-low": "#fff0f1",
+                "primary-fixed-dim": "#ffb1c0"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "lg": "24px",
+                "margin-mobile": "16px",
+                "sm": "8px",
+                "gutter": "24px",
+                "margin-desktop": "48px",
+                "md": "16px",
+                "xs": "4px",
+                "xl": "40px",
+                "unit": "4px"
+            },
+            "fontFamily": {
+                "headline-md": ["Atkinson Hyperlegible Next"],
+                "display-lg": ["Atkinson Hyperlegible Next"],
+                "body-md": ["Atkinson Hyperlegible Next"],
+                "body-lg": ["Atkinson Hyperlegible Next"],
+                "headline-lg": ["Atkinson Hyperlegible Next"],
+                "label-sm": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+            }
+          }
+        }
+      }
+    }catch(_e){}</script><meta charset="utf-8"/></head><body class="bg-background text-on-background font-body-md min-h-screen pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline fixed top-0 w-full z-50 flex justify-between items-center px-4 md:px-margin-desktop py-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">flood</span>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">Mumbai Alert</span>
+</div>
+<nav class="hidden md:flex items-center gap-xl">
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary-container transition-colors font-body-md" href="index.html">Dashboard</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary pb-1 font-body-md" href="reports.html">Reports</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary-container transition-colors font-body-md" href="resources.html">Resources</a>
+<a class="text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary-container transition-colors font-body-md" href="alerts.html">Alerts</a>
+</nav>
+<div class="flex items-center gap-md">
+<button class="hidden md:flex bg-primary text-on-primary px-lg py-sm rounded-lg font-bold hover:opacity-90 active:scale-95 transition-all">Emergency Call</button>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer">notifications</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer">account_circle</span>
+</div>
+</div>
+</header>
+<main class="pt-24 px-margin-mobile md:px-margin-desktop max-w-4xl mx-auto">
+<!-- Form Header -->
+<div class="mb-xl text-center md:text-left">
+<h1 class="font-headline-lg text-headline-lg text-on-surface mb-xs">Submit Incident Report</h1>
+<p class="text-on-surface-variant font-body-lg">Your report helps emergency teams respond faster to urban crises.</p>
+</div>
+<!-- Progress Stepper -->
+<div class="flex justify-between items-center mb-xl max-w-md mx-auto md:mx-0">
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-primary text-on-primary font-bold transition-all shadow-md" id="step-dot-1">1</div>
+<span class="text-label-sm font-label-sm uppercase">Type</span>
+</div>
+<div class="h-1 flex-1 mx-2 bg-surface-variant rounded-full">
+<div class="h-full bg-primary w-0 transition-all duration-500" id="progress-1"></div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-variant text-on-surface-variant font-bold transition-all" id="step-dot-2">2</div>
+<span class="text-label-sm font-label-sm uppercase">Location</span>
+</div>
+<div class="h-1 flex-1 mx-2 bg-surface-variant rounded-full">
+<div class="h-full bg-primary w-0 transition-all duration-500" id="progress-2"></div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-variant text-on-surface-variant font-bold transition-all" id="step-dot-3">3</div>
+<span class="text-label-sm font-label-sm uppercase">Media</span>
+</div>
+<div class="h-1 flex-1 mx-2 bg-surface-variant rounded-full">
+<div class="h-full bg-primary w-0 transition-all duration-500" id="progress-3"></div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-variant text-on-surface-variant font-bold transition-all" id="step-dot-4">4</div>
+<span class="text-label-sm font-label-sm uppercase">Urgency</span>
+</div>
+</div>
+<!-- Multi-step Form Content -->
+<div class="relative overflow-hidden min-h-[400px]" id="form-container">
+<!-- Step 1: Incident Type -->
+<section class="step-transition w-full" id="step-1">
+<h2 class="font-headline-md text-headline-md mb-lg">What kind of incident is this?</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<button class="type-card flex flex-col items-center p-xl rounded-xl border-2 border-outline-variant bg-surface hover:border-primary hover:bg-surface-container-low transition-all group" onclick="selectType('flooding')">
+<span class="material-symbols-outlined text-5xl text-primary mb-md group-hover:scale-110 transition-transform">water_damage</span>
+<span class="font-bold text-lg">Flooding</span>
+</button>
+<button class="type-card flex flex-col items-center p-xl rounded-xl border-2 border-outline-variant bg-surface hover:border-primary hover:bg-surface-container-low transition-all group" onclick="selectType('medical')">
+<span class="material-symbols-outlined text-5xl text-primary mb-md group-hover:scale-110 transition-transform">medical_services</span>
+<span class="font-bold text-lg">Medical Aid</span>
+</button>
+<button class="type-card flex flex-col items-center p-xl rounded-xl border-2 border-outline-variant bg-surface hover:border-primary hover:bg-surface-container-low transition-all group" onclick="selectType('roadblock')">
+<span class="material-symbols-outlined text-5xl text-primary mb-md group-hover:scale-110 transition-transform">block</span>
+<span class="font-bold text-lg">Road Block</span>
+</button>
+</div>
+</section>
+<!-- Step 2: Location (Hidden by default) -->
+<section class="step-transition hidden w-full" id="step-2">
+<h2 class="font-headline-md text-headline-md mb-lg">Where is this happening?</h2>
+<div class="space-y-lg">
+<button class="w-full flex items-center justify-between p-lg rounded-xl bg-primary text-on-primary shadow-lg hover:opacity-90 active:scale-[0.98] transition-all">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined">my_location</span>
+<span class="font-bold text-body-lg">Use Current Location</span>
+</div>
+<span class="text-label-sm font-label-sm bg-on-primary/20 px-sm py-xs rounded">GPS Required</span>
+</button>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-md flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">search</span>
+</div>
+<input class="w-full pl-xl pr-md py-lg rounded-xl border-outline-variant bg-surface-container-low text-on-surface focus:border-primary transition-all" placeholder="Search by Ward or Landmark (e.g. Bandra West, Gateway)" type="text"/>
+</div>
+<div class="h-48 w-full rounded-xl overflow-hidden border border-outline-variant relative">
+<div class="absolute inset-0 bg-surface-variant flex items-center justify-center" data-location="Mumbai City Center Map View" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQydUF2NMgmELDes-WQow1eljzBRk2P2PiRLFAp7m6Ym7viIfCQC-lEv-46sMXKUkJ9ZnS7xqFeMZkKqN_3AvtkepDsSmPG0KtaoJZdPCNhEUEj__QKsyjpgwBgGqWjNw0MvNkdi7C4ZW_rdHybmOeGf_LZFlCMh--ce08fvnvl3hzFav7jwTI2tIXT4-J29tOlVk_snNJucMNRsVbmGuqhh2GXuu0p0NN1z1xY_jb7E9CKpZ77MbQQRX9jxHAifB1m6wZg6Lm_qBe')">
+<div class="glass-panel px-lg py-md rounded-lg shadow-xl flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<span class="font-bold">Dadar East, Mumbai</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-xl flex justify-between">
+<button class="px-xl py-md text-primary font-bold hover:bg-surface-variant rounded-lg transition-all" onclick="prevStep(1)">Back</button>
+<button class="px-xl py-md bg-primary text-on-primary font-bold rounded-lg shadow-lg hover:opacity-90 active:scale-95 transition-all" onclick="nextStep(3)">Continue</button>
+</div>
+</section>
+<!-- Step 3: Photo Upload (Hidden by default) -->
+<section class="step-transition hidden w-full" id="step-3">
+<h2 class="font-headline-md text-headline-md mb-lg">Add Photo or Video</h2>
+<div class="border-2 border-dashed border-outline-variant rounded-2xl p-xl flex flex-col items-center justify-center bg-surface-container-lowest hover:border-primary transition-all cursor-pointer">
+<span class="material-symbols-outlined text-6xl text-outline mb-md" id="upload-icon">add_a_photo</span>
+<p class="font-bold text-body-lg mb-xs">Tap to capture or upload</p>
+<p class="text-on-surface-variant text-body-md">Max size 20MB. JPG, PNG or MP4.</p>
+</div>
+<div class="mt-lg grid grid-cols-3 gap-md hidden" id="preview-grid">
+<!-- Preview cards will be injected here if functional -->
+</div>
+<div class="mt-xl flex justify-between">
+<button class="px-xl py-md text-primary font-bold hover:bg-surface-variant rounded-lg transition-all" onclick="prevStep(2)">Back</button>
+<button class="px-xl py-md bg-primary text-on-primary font-bold rounded-lg shadow-lg hover:opacity-90 active:scale-95 transition-all" onclick="nextStep(4)">Next Step</button>
+</div>
+</section>
+<!-- Step 4: Priority (Hidden by default) -->
+<section class="step-transition hidden w-full" id="step-4">
+<h2 class="font-headline-md text-headline-md mb-lg">Set Priority Level</h2>
+<div class="grid grid-cols-1 gap-md">
+<label class="relative flex items-center p-lg rounded-xl border-2 border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary transition-all">
+<input class="w-6 h-6 text-primary focus:ring-primary" name="priority" type="radio" value="low"/>
+<div class="ml-lg">
+<span class="block font-bold text-lg">Minor (Level 1)</span>
+<span class="text-on-surface-variant text-body-md">Localized water logging, traffic slowing.</span>
+</div>
+<span class="ml-auto material-symbols-outlined text-tertiary">info</span>
+</label>
+<label class="relative flex items-center p-lg rounded-xl border-2 border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary transition-all">
+<input class="w-6 h-6 text-primary focus:ring-primary" name="priority" type="radio" value="medium"/>
+<div class="ml-lg">
+<span class="block font-bold text-lg">Moderate (Level 2)</span>
+<span class="text-on-surface-variant text-body-md">Significant accumulation, impassable for small vehicles.</span>
+</div>
+<span class="ml-auto material-symbols-outlined text-yellow-600">warning</span>
+</label>
+<label class="relative flex items-center p-lg rounded-xl border-2 border-primary bg-primary-fixed cursor-pointer">
+<input checked="" class="w-6 h-6 text-primary focus:ring-primary" name="priority" type="radio" value="severe"/>
+<div class="ml-lg">
+<span class="block font-bold text-lg">Severe (Level 3)</span>
+<span class="text-on-surface-variant text-body-md">Immediate danger, property damage, total road block.</span>
+</div>
+<span class="ml-auto material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">error</span>
+</label>
+</div>
+<div class="mt-xl space-y-md">
+<div class="hidden p-md bg-error-container text-on-error-container rounded-lg flex items-start gap-md" id="error-box">
+<span class="material-symbols-outlined">error</span>
+<p class="font-bold">Please select a priority level before submitting.</p>
+</div>
+<div class="flex justify-between">
+<button class="px-xl py-md text-primary font-bold hover:bg-surface-variant rounded-lg transition-all" onclick="prevStep(3)">Back</button>
+<button class="px-xl py-md bg-primary text-on-primary font-bold rounded-lg shadow-xl hover:opacity-90 active:scale-95 transition-all text-lg" onclick="submitReport()">Submit Report</button>
+</div>
+</div>
+</section>
+<!-- Success Screen (Hidden) -->
+<section class="step-transition hidden w-full text-center py-xl" id="success-screen">
+<div class="inline-flex items-center justify-center w-24 h-24 rounded-full bg-tertiary-container text-on-tertiary-container mb-lg">
+<span class="material-symbols-outlined text-5xl">check_circle</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg mb-md">Report Successfully Filed</h2>
+<p class="text-body-lg text-on-surface-variant max-w-sm mx-auto mb-xl">Your incident report (#FG-8821) has been received. Emergency teams in the Dadar ward have been notified.</p>
+<div class="flex flex-col gap-md">
+<button class="w-full py-md bg-primary text-on-primary font-bold rounded-lg shadow-lg" onclick="location.reload()">View Report Status</button>
+<button class="w-full py-md text-primary font-bold border-2 border-primary rounded-lg" onclick="location.reload()">Return to Dashboard</button>
+</div>
+</section>
+</div>
+</main>
+<!-- BottomNavBar (Mobile only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center bg-surface dark:bg-inverse-surface px-4 pb-4 pt-2 border-t border-outline-variant shadow-md">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-secondary-fixed-variant p-2" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-label-sm font-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-2xl p-2 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="text-label-sm font-label-sm">Report</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-secondary-fixed-variant p-2" href="#">
+<span class="material-symbols-outlined">map</span>
+<span class="text-label-sm font-label-sm">Map</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-secondary-fixed-variant p-2" href="#">
+<span class="material-symbols-outlined">warning</span>
+<span class="text-label-sm font-label-sm">Alerts</span>
+</a>
+</nav>
+<script>
+        let currentStep = 1;
+
+        function nextStep(step) {
+            document.getElementById(`step-${currentStep}`).classList.add('hidden');
+            document.getElementById(`step-${step}`).classList.remove('hidden');
+            
+            // Update progress bars
+            if (step > currentStep) {
+                document.getElementById(`progress-${currentStep}`).style.width = '100%';
+            }
+
+            // Update dots
+            const nextDot = document.getElementById(`step-dot-${step}`);
+            nextDot.classList.remove('bg-surface-variant', 'text-on-surface-variant');
+            nextDot.classList.add('bg-primary', 'text-on-primary', 'shadow-md');
+
+            currentStep = step;
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function prevStep(step) {
+            document.getElementById(`step-${currentStep}`).classList.add('hidden');
+            document.getElementById(`step-${step}`).classList.remove('hidden');
+            
+            // Reset progress bars
+            document.getElementById(`progress-${step}`).style.width = '0%';
+            
+            // Revert dots
+            const currentDot = document.getElementById(`step-dot-${currentStep}`);
+            currentDot.classList.remove('bg-primary', 'text-on-primary', 'shadow-md');
+            currentDot.classList.add('bg-surface-variant', 'text-on-surface-variant');
+
+            currentStep = step;
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function selectType(type) {
+            // Visual feedback on select
+            const cards = document.querySelectorAll('.type-card');
+            cards.forEach(c => c.classList.remove('border-primary', 'bg-primary-fixed'));
+            event.currentTarget.classList.add('border-primary', 'bg-primary-fixed');
+            
+            setTimeout(() => {
+                nextStep(2);
+            }, 300);
+        }
+
+        function submitReport() {
+            // Show loading state simulation
+            const btn = event.target;
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin">refresh</span> Processing...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                document.getElementById(`step-4`).classList.add('hidden');
+                document.getElementById('success-screen').classList.remove('hidden');
+                document.querySelector('.max-w-md.mx-auto.md\\:mx-0').classList.add('invisible');
+            }, 1500);
+        }
+
+        // Lightweight interaction for the "photo upload" simulation
+        document.getElementById('step-3').addEventListener('click', function(e) {
+            if(e.target.closest('.border-dashed')) {
+                const icon = document.getElementById('upload-icon');
+                icon.innerHTML = 'check_circle';
+                icon.classList.remove('text-outline');
+                icon.classList.add('text-primary');
+                e.target.closest('.border-dashed').classList.add('bg-primary-fixed');
+                alert("Simulated: Image file attached successfully.");
+            }
+        });
+    </script>
+</body></html>
